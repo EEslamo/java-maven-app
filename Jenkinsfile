@@ -1,6 +1,11 @@
+#!/usr/bin/env groovy
+/* groovylint-disable-next-line CompileStatic */
+@library('jenkins-shared-library')
+
+/* groovylint-disable-next-line NoDef */
 def gv
 
-pipeline {   
+pipeline {
     agent any
     tools {
         maven 'Maven'
@@ -16,8 +21,7 @@ pipeline {
         stage("build jar") {
             steps {
                 script {
-                    gv.buildJar()
-
+                    buildJar()
                 }
             }
         }
@@ -25,7 +29,7 @@ pipeline {
         stage("build image") {
             steps {
                 script {
-                    gv.buildImage()
+                    buildImage()
                 }
             }
         }
