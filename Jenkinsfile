@@ -1,8 +1,6 @@
 #!/usr/bin/env groovy
-/* groovylint-disable-next-line CompileStatic */
-@library('jenkins-shared-library')
+@Library('jenkins-shared-library')
 
-/* groovylint-disable-next-line NoDef */
 def gv
 
 pipeline {
