@@ -27,7 +27,7 @@ pipeline {
         stage("build image") {
             steps {
                 script {
-                    buildImage()
+                    buildImage 'eeslamo003/jenkins-shared-library:jma-3.0'
                 }
             }
         }
